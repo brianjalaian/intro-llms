@@ -19,6 +19,15 @@ for f in out.rglob("*"):
         s = f.read_text(errors="ignore")
         n = re.sub(r"http://localhost:\d+", LIVE, s)  # don't rewrite other links here: the HTML and the page data must stay identical or the page flashes (React hydration error)
         if n != s: f.write_text(n)
+# cookie consent + Google Analytics (assets/consent-analytics.js, same file as the CAP 6606 site).
+# GA4 property "brianjalaian.com", shared with the other sites; loads only after the visitor accepts.
+GA_ID = "G-2M8K8LD50G"
+shutil.copy("assets/consent-analytics.js", out / "consent-analytics.js")
+tag = f'<script src="/llm/consent-analytics.js" data-ga="{GA_ID}" defer></script>'
+for f in out.rglob("*.html"):
+    if "slides" in f.parts: continue
+    s = f.read_text(errors="ignore")
+    if "</head>" in s and tag not in s: f.write_text(s.replace("</head>", tag + "</head>", 1))
 # every link inside the course must work
 bad = set()
 for f in out.rglob("*.html"):

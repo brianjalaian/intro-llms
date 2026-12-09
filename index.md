@@ -36,3 +36,5 @@ You type words. The model sees numbers. Over eight weeks you follow those number
 ## Instructor
 
 Dr. Brian Jalaian, University of West Florida. [brianjalaian.com](https://brianjalaian.com)
+
+<small>[Cookie settings](https://courses.brianjalaian.com/llm/#cookie-settings)</small>
