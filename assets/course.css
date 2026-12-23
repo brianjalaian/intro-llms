@@ -15,6 +15,9 @@ article iframe { border: 1px solid var(--line); border-radius: 8px; }
 html.dark { --line: #2d2f33; --ember: #f3ab35; }
 :focus-visible { outline: 2px solid var(--ember); outline-offset: 2px; }
 html.dark article img { background: #f7f5ef; border-radius: 8px; padding: 8px; }
+/* Launch buttons (Colab, Kaggle): natural size, no box */
+html article a > img { height: 24px !important; width: auto !important; max-width: none; margin: 0 !important; padding: 0; background: none; border-radius: 0; }
+html.dark article a > img { padding: 0; background: none; border-radius: 0; }
 html:not(.dark) article a[href] { color: #a04e10 !important; }
 html.dark article a[href] { color: var(--ember) !important; }
 html:not(.dark) .myst-outline, html:not(.dark) .myst-outline * , html:not(.dark) nav[aria-label="Document Outline"] { background-color: transparent; }

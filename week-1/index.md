@@ -22,7 +22,7 @@ By the end of the week you can:
 | Step | What | Time |
 |---|---|---|
 | 1 | [Watch the lecture](#lecture), or read the slides at your own pace | 45 min |
-| 2 | **Main exercise:** the [notebook](notebook.ipynb), five blanks with automatic checks and a self-check at the end | 60 min |
+| 2 | **Main exercise:** the [notebook](notebook.ipynb), five blanks with automatic checks and a self-check at the end. Open it in [Colab](https://colab.research.google.com/github/brianjalaian/intro-llms/blob/main/week-1/notebook.ipynb) or [Kaggle](https://kaggle.com/kernels/welcome?src=https://github.com/brianjalaian/intro-llms/blob/main/week-1/notebook.ipynb) | 60 min |
 | 3 | Exercise 1B: the BPE merge loop (its own notebook, added soon) | 30 min |
 
 (lecture)=
